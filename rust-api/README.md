@@ -5,7 +5,7 @@ Fans requests out to two `rust-worker` deployments over HTTP.
 - `GET /workers` calls `GET /health` on each worker.
 - `POST /work` sends the request body to `POST /work` on each worker.
 
-Each response lists the URL, status, latency, and body or error for every worker.
+Each response identifies the API instance and includes per-worker metadata: the target hostname, port, and URL, request and response sizes, response headers, HTTP status and version, and timing for response headers, body read, and total duration. Connection failures include the error and elapsed time.
 
 ## Environment
 
